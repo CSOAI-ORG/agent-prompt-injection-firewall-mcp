@@ -15,7 +15,7 @@ classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :
 dependencies = ["mcp>=1.0.0"]
 
 [project.urls]
-Homepage = "https://meok.ai/agent-prompt-injection-firewall-mcp"
+Homepage = "https://meok.ai"
 Repository = "https://github.com/meok-ai-labs/agent-prompt-injection-firewall-mcp"
 
 [tool.hatch.build.targets.wheel]
